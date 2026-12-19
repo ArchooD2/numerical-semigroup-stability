@@ -1,6 +1,6 @@
 # Numerical Semigroup Stability
 
-Supporting code for **Sharp Stability Bounds for Generalized Quasi-Ordinarization of Numerical Semigroups**, by PJ Hayes.
+Supporting code for **Sharp Stability Bounds for Generalized Quasi-Ordinarization of Numerical Semigroups**
 
 ## Main Results
 
